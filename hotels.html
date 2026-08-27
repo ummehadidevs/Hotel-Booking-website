@@ -1,0 +1,625 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>StayLux - Hotel Booking</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+
+    <!--NAVBAR -->
+
+    <header class="navbar">
+
+        <div class="logo">
+            Stay<span>Lux</span>
+        </div>
+
+
+        <nav>
+
+            <a href="index.html">Home</a>
+
+            <a href="hotels.html">Hotels</a>
+
+            <a href="Destinations.html">Destinations</a>
+
+            <a href="about.html">About</a>
+
+            <a href="review.html">Reviews</a>
+
+            <a href="contact.html">Contact</a>
+
+        </nav>
+
+
+        <button class="login-btn" onclick="loginUser()">
+
+            Login
+
+        </button>
+
+    </header>
+
+
+
+
+
+
+    <!-- HOTELS -->
+
+    <section class="hotels" id="hotels">
+
+        <div class="section-heading">
+
+            <p>OUR COLLECTION</p>
+
+            <h2>
+                Popular Hotels
+            </h2>
+
+            <span>
+                Hand-picked hotels for your perfect vacation.
+            </span>
+
+        </div>
+
+
+        <!-- FILTER BUTTONS -->
+
+        <div class="filters">
+
+            <button onclick="filterHotels('all')">
+
+                All Hotels
+
+            </button>
+
+
+            <button onclick="filterHotels('luxury')">
+
+                Luxury
+
+            </button>
+
+
+            <button onclick="filterHotels('resort')">
+
+                Resorts
+
+            </button>
+
+
+            <button onclick="filterHotels('budget')">
+
+                Budget
+
+            </button>
+
+        </div>
+
+
+        <!-- HOTEL CARDS -->
+
+        <div class="hotel-grid" id="hotelContainer">
+
+        </div>
+
+    </section>
+
+
+
+    <!-- DESTINATIONS -->
+
+    <section class="destinations" id="destinations">
+
+        <div class="section-heading">
+
+            <p>EXPLORE THE WORLD</p>
+
+            <h2>
+                Popular Destinations
+            </h2>
+
+            <span>
+                Explore amazing places around the world.
+            </span>
+
+        </div>
+
+
+        <div class="destination-grid">
+
+
+            <div class="destination-card">
+
+                <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=900&q=80">
+
+                <div>
+
+                    <h3>
+                        Maldives
+                    </h3>
+
+                    <p>
+                        45+ Hotels
+                    </p>
+
+                </div>
+
+            </div>
+
+
+
+            <div class="destination-card">
+
+                <img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=900&q=80">
+
+                <div>
+
+                    <h3>
+                        Bali
+                    </h3>
+
+                    <p>
+                        80+ Hotels
+                    </p>
+
+                </div>
+
+            </div>
+
+
+
+            <div class="destination-card">
+
+                <img src="https://images.unsplash.com/photo-1506197603052-3cc9c3a201bd?auto=format&fit=crop&w=900&q=80">
+
+                <div>
+
+                    <h3>
+                        Dubai
+                    </h3>
+
+                    <p>
+                        100+ Hotels
+                    </p>
+
+                </div>
+
+            </div>
+
+
+
+            <div class="destination-card">
+
+                <img src="https://images.unsplash.com/photo-1530789253388-582c481c54b0?auto=format&fit=crop&w=900&q=80">
+
+                <div>
+
+                    <h3>
+                        Thailand
+                    </h3>
+
+                    <p>
+                        70+ Hotels
+                    </p>
+
+                </div>
+
+            </div>
+
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ABOUT -->
+
+    <section class="about" id="about">
+
+
+        <div class="about-image">
+
+            <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=1000&q=80">
+
+        </div>
+
+
+        <div class="about-text">
+
+            <p class="gold-text">
+                WHY CHOOSE STAYLUX
+            </p>
+
+
+            <h2>
+
+                We Make Your
+                <span>Journey Better</span>
+
+            </h2>
+
+
+            <p>
+
+                We believe that finding the perfect hotel
+                should be simple, fast and enjoyable.
+
+            </p>
+
+
+            <div class="features">
+
+                <div>
+
+                    <strong>
+                        ✓
+                    </strong>
+
+                    <span>
+                        Best Price Guarantee
+                    </span>
+
+                </div>
+
+
+                <div>
+
+                    <strong>
+                        ✓
+                    </strong>
+
+                    <span>
+                        Secure Booking
+                    </span>
+
+                </div>
+
+
+                <div>
+
+                    <strong>
+                        ✓
+                    </strong>
+
+                    <span>
+                        24/7 Customer Support
+                    </span>
+
+                </div>
+
+
+                <div>
+
+                    <strong>
+                        ✓
+                    </strong>
+
+                    <span>
+                        Verified Hotels
+                    </span>
+
+                </div>
+
+            </div>
+
+
+            <button onclick="showAbout()">
+
+                Learn More →
+
+            </button>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- REVIEWS -->
+
+    <section class="reviews" id="reviews">
+
+        <div class="section-heading">
+
+            <p>TESTIMONIALS</p>
+
+            <h2>
+                What Our Guests Say
+            </h2>
+
+        </div>
+
+
+        <div class="review-grid">
+
+
+            <div class="review-card">
+
+                <div class="stars">
+                    ★★★★★
+                </div>
+
+                <p>
+
+                    "Amazing experience! The hotel was
+                    beautiful and the booking process was
+                    extremely easy."
+
+                </p>
+
+                <h4>
+                    Sarah Ahmed
+                </h4>
+
+                <span>
+                    Rangpur, Bangladesh
+                </span>
+
+            </div>
+
+
+
+            <div class="review-card">
+
+                <div class="stars">
+                    ★★★★★
+                </div>
+
+                <p>
+
+                    "I found a beautiful resort at a very
+                    good price. Definitely recommended!"
+
+                </p>
+
+                <h4>
+                    James Wilson
+                </h4>
+
+                <span>
+                    London, UK
+                </span>
+
+            </div>
+
+
+
+            <div class="review-card">
+
+                <div class="stars">
+                    ★★★★★
+                </div>
+
+                <p>
+
+                    "The website is simple and professional.
+                    I booked my hotel within minutes."
+
+                </p>
+
+                <h4>
+                    Tanvir Hasan
+                </h4>
+
+                <span>
+                    Chittagong, Bangladesh
+                </span>
+
+            </div>
+
+
+        </div>
+
+    </section>
+
+
+    <!--   NEWSLETTER -->
+
+    <section class="newsletter">
+
+        <div>
+
+            <p>
+                GET SPECIAL OFFERS
+            </p>
+
+            <h2>
+                Subscribe & Get Exclusive Deals
+            </h2>
+
+        </div>
+
+
+        <div class="subscribe">
+
+            <input type="email" id="email" placeholder="Enter your email">
+
+
+            <button onclick="subscribe()">
+
+                Subscribe
+
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!--  FOOTER -->
+
+    <footer id="contact">
+
+        <div class="footer-grid">
+
+
+            <div>
+
+                <h2>
+                    Stay<span>Lux</span>
+                </h2>
+
+                <p>
+
+                    Making your travel dreams
+                    comfortable and memorable.
+
+                </p>
+
+            </div>
+
+
+
+            <div>
+
+                <h3>
+                    Company
+                </h3>
+
+                <a href="#about">
+                    About Us
+                </a>
+
+                <a href="#hotels">
+                    Hotels
+                </a>
+
+                <a href="#reviews">
+                    Reviews
+                </a>
+
+            </div>
+
+
+
+            <div>
+
+                <h3>
+                    Support
+                </h3>
+
+                <a href="#">
+                    Help Center
+                </a>
+
+                <a href="#">
+                    Privacy Policy
+                </a>
+
+                <a href="#">
+                    Terms & Conditions
+                </a>
+
+            </div>
+
+
+
+            <div>
+
+                <h3>
+                    Contact
+                </h3>
+
+                <p>
+                    📧 hello@staylux.com
+                </p>
+
+                <p>
+                    📞 +880 1234-567890
+                </p>
+
+                <p>
+                    📍 Dhaka, Bangladesh
+                </p>
+
+            </div>
+
+
+        </div>
+
+
+        <div class="copyright">
+
+            © 2026 StayLux.
+            All Rights Reserved.
+
+        </div>
+
+    </footer>
+
+
+
+    <!--  BOOKING MODAL -->
+
+    <div class="modal" id="bookingModal">
+
+
+        <div class="booking-box">
+
+
+            <button class="close" onclick="closeBooking()">
+
+                ×
+
+            </button>
+
+
+            <p class="gold-text">
+                HOTEL BOOKING
+            </p>
+
+
+            <h2 id="selectedHotel">
+                Hotel Name
+            </h2>
+
+
+            <p>
+                Complete your booking below.
+            </p>
+
+
+            <input type="text" id="name" placeholder="Your Full Name">
+
+
+            <input type="email" id="bookingEmail" placeholder="Your Email">
+
+
+            <input type="tel" id="phone" placeholder="Phone Number">
+
+
+            <button class="confirm-button" onclick="confirmBooking()">
+
+                Confirm Booking
+
+            </button>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- JavaScript -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
+```
